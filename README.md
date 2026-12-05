@@ -1,8 +1,8 @@
-## 📅 Progress Log
+## 📅 Progress Log (Apna College Java + DSA)
 
-| Day | Topic Covered | Key Programs & Concepts | Status |
-| :--- | :--- | :--- | :--- |
-| **Day 1** | Java Setup & Basics | Variables, Input/Output (`Scanner`), Basic Arithmetic | ✅ Completed |
-| **Day 2** | Conditional Statements | `if-else`, `else-if`, `switch-case`, Basic Calculator | ✅ Completed |
-| **Day 3** | Loops in Java (`for`, `while`, `do-while`) | `factorial` (handling `long` overflow), `isPrime` ($\sqrt{n}$ optimization) | ✅ Completed |
-| **Day 4** | Loop Practice & Dry-Runs | Sum of $N$ natural numbers, Multiplication tables, Edge cases (`n <= 1`) | ✅ Completed |
+| Day | Lecture | Topic Covered | Programs & Concepts | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **Day 1** | Lecture 1–2 | Java Setup & Variables | JDK/Eclipse setup, `Scanner` I/O, variables, data types, basic arithmetic | ✅ Completed |
+| **Day 2** | Lecture 3 | Conditional Statements | `if-else`, `else-if`, `switch-case`, CLI calculator | ✅ Completed |
+| **Day 3** | Lecture 4 | Loops (`for`, `while`, `do-while`) | `factorial.java` (`long` overflow fix), `isPrime.java` ($\sqrt{n}$ `i * i <= n` optimization) | ✅ Completed |
+| **Day 4** | Lecture 5 | Nested Loops & Pattern Printing | Solid/Hollow Rectangle, Half & Inverted Pyramids, Floyd's Triangle, 0-1 Triangle | ✅ Completed |
