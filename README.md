@@ -1,4 +1,4 @@
-## 📅 Progress Log (Apna College Java + DSA)
+## 📅 Progress Log (Java + DSA)
 
 | Day | Lecture | Topic Covered | Programs & Concepts | Status |
 | :--- | :--- | :--- | :--- | :--- |
