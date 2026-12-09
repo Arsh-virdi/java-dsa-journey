@@ -7,3 +7,4 @@
 | **Day 3** | Lecture 4 | Loops (`for`, `while`, `do-while`) | `factorial.java` (`long` overflow fix), `isPrime.java` ($\sqrt{n}$ `i * i <= n` optimization) | ✅ Completed |
 | **Day 4** | Lecture 5 | Nested Loops & Pattern Printing | Solid/Hollow Rectangle, Half & Inverted Pyramids, Floyd's Triangle, 0-1 Triangle | ✅ Completed |
 | **Day 5** | Lecture 6 | Advanced Nested-Loop Patterns | Butterfly, Solid Rhombus, Number Pyramid, Palindromic & Diamond patterns (`Butterfly.java`, `Rhombus.java`, `NumberPyramid.java`, `Palindromic.java`, `Diamond.java`) | ✅ Completed |
+| **Day 6** | Lecture 7 | Functions & Methods in Java | Function syntax, call stack, parameters vs arguments, `return` types, `factorial` & binomial coefficient functions | ✅ Completed |
