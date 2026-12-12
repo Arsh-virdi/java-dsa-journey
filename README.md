@@ -8,4 +8,5 @@
 | **Day 4** | Lecture 5 | Nested Loops & Pattern Printing | Solid/Hollow Rectangle, Half & Inverted Pyramids, Floyd's Triangle, 0-1 Triangle | ✅ Completed |
 | **Day 5** | Lecture 6 | Advanced Nested-Loop Patterns | Butterfly, Solid Rhombus, Number Pyramid, Palindromic & Diamond patterns (`Butterfly.java`, `Rhombus.java`, `NumberPyramid.java`, `Palindromic.java`, `Diamond.java`) | ✅ Completed |
 | **Day 6** | Lecture 7 | Functions & Methods in Java | Function syntax, call stack, parameters vs arguments, `return` types, `factorial` & binomial coefficient functions | ✅ Completed |
-| **Day 7** | Lecture 8 | Functions Practice Set (Lecture 8) | Solved 10+ function-based problems: average, sum of odd numbers, max of two, circumference, voting eligibility, GCD & Fibonacci series (`FunctionsPractice.java`) | ✅ Completed |
+| **Day 7** | Lecture 8 | Functions Practice Set (Lecture 8) | Solved function-based problems: average, sum of odd numbers, max of two, circumference, vote elgibilty, (`FunctionsPractice.java`) | ✅ Completed |
+| **Day 8** | Lecture 8 | Functions Practice Set (Completed) | Completed remaining Lecture 8 problems: positive/negative/zero counter, $x^n$ power calculation, and Fibonacci series (`CountNumbers.java`, `Power.java`, `Fibonacci.java`) | ✅ Completed |
