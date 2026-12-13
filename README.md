@@ -10,3 +10,4 @@
 | **Day 6** | Lecture 7 | Functions & Methods in Java | Function syntax, call stack, parameters vs arguments, `return` types, `factorial` & binomial coefficient functions | ✅ Completed |
 | **Day 7** | Lecture 8 | Functions Practice Set (Lecture 8) | Solved function-based problems: average, sum of odd numbers, max of two, circumference, vote elgibilty, (`FunctionsPractice.java`) | ✅ Completed |
 | **Day 8** | Lecture 8 | Functions Practice Set (Completed) | Completed remaining Lecture 8 problems: positive/negative/zero counter, $x^n$ power calculation, and Fibonacci series (`CountNumbers.java`, `Power.java`, `Fibonacci.java`) | ✅ Completed |
+| **Day 9** | Lecture 9 | Time & Space Complexity (Lecture 9) | Asymptotic notations (Big-O, Omega, Theta), best/average/worst-case analysis, nested-loop complexity calculation & auxiliary space (`TimeComplexity.java` / notes) | ✅ Completed |
