@@ -13,4 +13,5 @@
 | **Day 9** | Lecture 9 | Time & Space Complexity  | Asymptotic notations (Big-O, Omega, Theta), best/average/worst-case analysis, nested-loop complexity calculation & auxiliary space (`TimeComplexity.java` / notes) | ✅ Completed |
 | **Day 10** | (Lecture 10) | Arrays Introduction | 1D array declaration, zero-indexed memory allocation, `Scanner` array input/traversal, linear search, min/max element & sorted check | ✅ Completed |
 | **Day 11** | Leetcode Problems |LeetCode Math & Number Theory Practice (3 Solved) | Solved LeetCode **#7 Reverse Integer** (32-bit signed overflow checks), **#9 Palindrome Number** (without string conversion), and **#204 Count Primes** (Sieve of Eratosthenes in $O(n \log \log n)$) (`ReverseInteger.java`, `PalindromeNumber.java`, `CountPrimes.java`) | ✅ Completed |
+| **Day 12** | Striver's A2Z Basic Maths (10 Solved) | Completed 10 problems: count digits, count odd digits, reverse a number, palindrome number, largest digit, factorial, Armstrong number, perfect number, prime check & count primes till N (`BasicMaths.java`) | ✅ Completed |
 
